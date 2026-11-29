@@ -1,5 +1,12 @@
 # Web Accessibility
 
+> **This repo has moved.** The plugin now lives in [`plugins/web-accessibility/`](https://github.com/blixxurd/fidget-plugins/tree/main/plugins/web-accessibility) of [blixxurd/fidget-plugins](https://github.com/blixxurd/fidget-plugins), with its full history, and this repo is archived. Install it from fidget.io:
+>
+> ```
+> /plugin marketplace add https://fidget.io/marketplace.json
+> /plugin install web-accessibility@fidget
+> ```
+
 A cited reference on **building web pages and apps that meet WCAG 2.2 AA and work with assistive
 technology** — research, a synthesized master guide, and HTML/CSS/ARIA samples. Durable context for
 humans **and** AI agents.
